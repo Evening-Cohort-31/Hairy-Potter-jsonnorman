@@ -1,5 +1,6 @@
 // Imports go first
 import { makePottery } from "./PotteryWheel.js"
+import { firePottery } from "./kiln.js"
 
 
 // Make 5 pieces of pottery at the wheel
@@ -9,10 +10,18 @@ let bowl = makePottery("Bowl", 2, 2)
 let pipe = makePottery("Pipe", 1, 1)
 let pitcher = makePottery("Pitcher", 3, 6)
 
+// console.log(mug) //testing
+// console.log(vase)  //testing
 
 // Fire each piece of pottery in the kiln
-console.log(mug)
-console.log(vase)
+firePottery(mug,2200)
+firePottery(vase,2300)
+firePottery(bowl,1700)
+firePottery(pipe,1600)
+firePottery(pitcher,2200)
+
+// console.log(mug) //testing
+// console.log(firePottery(vase,2300)) //testing
 
 // Determine which ones should be sold, and their price
 
