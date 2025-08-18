@@ -7,8 +7,8 @@ import { usePottery } from "./PotteryCatalog.js" // "Must get the items to be so
 export const PotteryList = () => {
     const pieces = usePottery ();      // had to confirm this, using for dot notation when converting pottery objects to html in next section
 
-    // now converting each piece to html
-    const sales = pieces.map (p => `
+    // now converting each piece to html -- return not a const, otherwise always returns same value!
+    return pieces.map (p => `
 <section class="pottery" id="pottery--1">
   <h2 class="pottery__shape">Mug</h2>
   <div class="pottery__properties">
