@@ -8,13 +8,15 @@ export const PotteryList = () => {
     const pieces = usePottery ();      // had to confirm this, using for dot notation when converting pottery objects to html in next section
 
     // now converting each piece to html -- return not a const, otherwise always returns same value!
-    return pieces.map (p => `
-<section class="pottery" id="pottery--1">
-  <h2 class="pottery__shape">Mug</h2>
+
+  const html = pieces.map(p => `
+<section class="pottery" id="pottery--${p.id}">
+  <h2 class="pottery__shape">${p.shape}</h2>
   <div class="pottery__properties">
-    Item weighs 3 grams and is 6 cm in height
+    Item weighs ${p.weight} grams and is ${p.height} cm in height
   </div>
-  <div class="pottery__price">Price is $20</div>
-</section>`);
-        return sales.join('\n');
-}
+  <div class="pottery__price">Price is $${p.price}</div>
+</section>`).join("");
+
+  return html;
+};

@@ -114,18 +114,29 @@ In the `main.js` module, invoke the `PotteryList` component function. Take its r
 
 **THEN PUSH YOUR CODE TO GITHUB**
 
-
 ## Vocabulary and Understanding
 
 > 🧨 Before you click the "Assessment Complete" button on the Learning Platform, add your answers below for each question and make a commit. It is your option to request a face-to-face meeting with a coach for a vocabulary review.
 
 1. Explain how you got the HTML, with the correct data, displayed in the browser?
-   > Your answer here
+
+   > Painfully. In all honestly this part took the most time for myself. I originally had created a new static variable instead of returning so it could be dynamic based on what was being input. This kept spitting errors which is eventually how I found my mistake.
+
 2. In the **PotteryList** module, when you iterate your pottery, you need to show the evidence of what the **weight** property's value is for the 2nd piece of pottery. Use [Loom](https://www.loom.com/) to record your browser window with the developer tools open and show those values.
-   > Paste your video's public URL here
+
+   > [(https://www.loom.com/share/717cc54377c048ec81577269fa38db91)]
+
 3. The **PotteryWheel** module has a single function named `makePottery`. Why doesn't that module have all of the other code in it?
-   > Your answer here
+
+   > First and Foremost, I would argue because that is what was requested. However to dive deeper, it's because that is am important part of the process that houses it's own function. It identifies the indivdual pieces along with listing their important object information.
+
+   What is PotteryWheel: A step in the process of making pottery. Important because it's before anything can be considered 'Cracked' or 'Fired'. Similar to housing bracket in accounting. Other JS pages are important for their own functions, this just houses the wheel.
+
+   What does it Do: Gives individual unique IDs to each pottery piece along with other important imformation about the objects such as weight, shape, and height.
+
 4. The pottery shop has learned that there is a set of customers that are willing to buy cracked pottery at a discounted price of $2.50. That means that the cracked pottery should now be displayed in the catalog. Explain the changes that this new business strategy would cause to your algorithm.
-   > Your answer here
+
+   > First I would check the business agreement for additional costs and check with the project manager. If everything is covered and assigned, I would look into the if ... else statements around cracked and !cracked. I would add an alternative for cracked in the PotteryCatalog that listed similar information to the !cracked. We could either then hard code in the piece.price = 2.50 or discuss an option for a discount function that appropiates the cost based on the total value of the item accordingly. (The price of a cracked mug should be slightly less than a large vase).
+
 5. In the **Kiln** module, you have a `firePottery()` function. You need to demonstrate how to use the debugger to verify the values of the parameters for that function when your code runs. Use [Loom](https://www.loom.com/) to record your browser window with the developer tools open and show those values.
-   > Paste your video's public URL here
+   > [(https://www.loom.com/share/77ae92e902c847d9bad835d58a5e00bc)]
