@@ -1,6 +1,7 @@
 // Imports go first
 import { makePottery } from "./PotteryWheel.js"
 import { firePottery } from "./kiln.js"
+import { toSellOrNotToSell, usePottery } from "./PotteryCatalog.js"
 
 
 // Make 5 pieces of pottery at the wheel
@@ -25,6 +26,14 @@ firePottery(pitcher,2200)
 
 // Determine which ones should be sold, and their price
 
+toSellOrNotToSell(mug)
+toSellOrNotToSell(vase)
+toSellOrNotToSell(bowl)
+toSellOrNotToSell(pipe)
+toSellOrNotToSell(pitcher)
+
+// console.log(mug) // testing
+// console.log(toSellOrNotToSell(mug)). // testing difference
 
 // Invoke the component function that renders the HTML list
 
